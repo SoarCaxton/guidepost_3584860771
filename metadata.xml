@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>GuidePost路标</name>
+    <directory>guidepost</directory>
+    <id>3584860771</id>
+    <description>
+    Calculates the shortest path from known rooms and shows guideposts on doors indicating the direction and distance to special rooms.
+    Press '-' or '=' to open the minimap, hold Alt to toggle the map position, and press Backspace to close the minimap.
+    Left-click numbers, guideposts, or special rooms on the minimap to set a navigation target; right-click a room on the minimap to quick-teleport; middle-click cancels navigation.
+    When the minimap is open, pressing '-' or '=' will automatically navigate to reachable special rooms.
+	基于已知的房间，计算最短路径；在门上显示小图标，以指示特殊房间的方向和距离。
+    按下'-'或'='键打开小地图，按alt键切换地图显示位置，按退格键关闭小地图。
+    左键单击数字、路标或小地图上的特殊房间可指定导航目标，右键单击小地图上的房间可进行快速传送，中键可取消导航。
+    在小地图打开时，按下'-'或'='键会自动导航向可到达的特殊房间。
+	</description>
+    <version>4.0.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Tweaks"/>
+    <tag id="Graphics"/>
+</metadata>
